@@ -1,0 +1,7 @@
+C:\Users\Alisson Costa\source\repos\taboada\taboada\obj\Debug\taboada.csproj.AssemblyReference.cache
+C:\Users\Alisson Costa\source\repos\taboada\taboada\obj\Debug\taboada.csproj.CoreCompileInputs.cache
+C:\Users\Alisson Costa\source\repos\taboada\taboada\bin\Debug\taboada.exe.config
+C:\Users\Alisson Costa\source\repos\taboada\taboada\bin\Debug\taboada.exe
+C:\Users\Alisson Costa\source\repos\taboada\taboada\bin\Debug\taboada.pdb
+C:\Users\Alisson Costa\source\repos\taboada\taboada\obj\Debug\taboada.exe
+C:\Users\Alisson Costa\source\repos\taboada\taboada\obj\Debug\taboada.pdb
